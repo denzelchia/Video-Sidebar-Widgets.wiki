@@ -1,4 +1,3 @@
-Any Question for me?
+**Got a question for me?**
 
-Follow me on Twitter and Tweet me your question!
-https://twitter.com/denzelchia
+Follow me on <a href='https://twitter.com/denzelchia' target='_blank'>Twitter!</a> and send me a tweet!
