@@ -1,3 +1,5 @@
+## Video Sidebar Widgets ( WordPress Plugin ) Documentation
+
 ### Video Sharing Networks Supported
 
 *     YouTube
