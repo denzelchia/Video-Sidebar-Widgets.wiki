@@ -120,8 +120,8 @@ Reload the webpage where you use the widget, each time you reload, the widget wi
 ### Metacafe Video ID
 
 * Video ID is found on the Browser URL bar. Towards the end of the URL of the Video, from watch/ onwards
-* For example - The video ID for the following URL is yt-ysSxxIqKNN0/linkin_park_new_divide/
-* http://www.metacafe.com/watch/yt-ysSxxIqKNN0/linkin_park_new_divide/
+* For example - The video ID for the following URL is 176706/my_sea_horses/
+* http://www.metacafe.com/watch/176706/my_sea_horses/
 
 ### Revver Video ID
 
