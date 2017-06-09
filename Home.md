@@ -83,12 +83,12 @@ Reload the webpage where you use the widget, each time you reload, the widget wi
 *  Go to Add New under Posts or Pages.
 *  Wait for TinyMCE Editor to load.
 *  Look for the yellow color video quicktag on the first row of quicktags on the TinyMCE editor.
-![Video Quicktag] (http://i.imgur.com/0e2C1GP.png)
+![Video Quicktag](http://i.imgur.com/0e2C1GP.png)
 *  Click on it will bring up a dialog box.
-![Popup Dialog] (http://i.imgur.com/iW5pC5O.png)
+![Popup Dialog](http://i.imgur.com/iW5pC5O.png)
 *  Fill in the Video ID and Select the Video Source accordingly. Fill up all other option or leave it to use default setting.
 *  Click insert and a video shortcode will appear on the textarea of the editor.
-![Shortcode in Editor] (http://i.imgur.com/BQJ8Ycc.png)
+![Shortcode in Editor](http://i.imgur.com/BQJ8Ycc.png)
 *  Save draft and click on preview to view video.
 *  To align video. Simply highlight the shortcode and click on alignment quicktag on the editor.
 *  Publish post or page after filling up content.
@@ -179,4 +179,4 @@ Reload the webpage where you use the widget, each time you reload, the widget wi
 * http://6.cn/p/ftdEQi6MWAVvwwAn6YD5VA.swf
 
 ### Google Video ID
-* This service was [shut down by Google on August 20, 2012] (https://en.wikipedia.org/wiki/Google_Videos)
+* This service was [shut down by Google on August 20, 2012](https://en.wikipedia.org/wiki/Google_Videos)
