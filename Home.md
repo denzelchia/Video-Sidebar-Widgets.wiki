@@ -2,68 +2,68 @@
 
 ### Video Sharing Networks Supported
 
-*     YouTube
-*     Vimeo
-*     WordPress.tv
-*     Veoh
-*     Metacafe
-*     Revver
-*     Blip.tv
-*     MySpace Videos
-*     DailyMotion
-*     Viddler
-*     Tudou
-*     Youku
-*     6.cn
-*     Google Videos ( shut down by Google )
-*     Tangle (not supporting anymore)
+* YouTube
+* Vimeo
+* WordPress.tv
+* Veoh
+* Metacafe
+* Revver
+* Blip.tv
+* MySpace Videos
+* DailyMotion
+* Viddler
+* Tudou
+* Youku
+* 6.cn
+* Google Videos ( shut down by Google )
+* Tangle (not supporting anymore)
 
 ### No autoplay of flash videos for the following video networks;
 
-*     WordPress.tv
-*     Tudou
-*     YouKu
-*     6.cn
-*     Blip.tv
+* WordPress.tv
+* Tudou
+* YouKu
+* 6.cn
+* Blip.tv
 
 ### Deploy Widgets and Admin Settings Page
 
-*     After activating plugin, go to Appearance > Widgets to set them up in your sidebar!
-*     There is a plugin admin page under settings. You can un-check component to disable it.
+* After activating plugin, go to Appearance > Widgets to set them up in your sidebar!
+* There is a plugin admin page under settings. You can un-check component to disable it.
 
 ### How to use Video Sidebar Widgets
 
-*     Simply drag the widget to the sidebar. The widget will drop automatically.
-*     Key in the Title (if necessary).
-*     Select Video Source from drop down list.
-*     Key in Video ID (please look for instructions to find Video ID within this site).
-*     Key in Width of video.
-*     Key in Height of Video.
-*     Select Auto Play settings. Select Yes to play flash video automatically after web page loads, or Select No to prevent Video from automatically playing after web page loads.
-*     Auto play feature is not supported for certain video networks.
-*     Lastly, remember to click on save.
-*     A preview video of fixed width and height and without autoplay function will appear on top of the widget form.
-*     If the video is correct, you may proceed to see the video live on your blog sidebar.
-*     Re-enter width or height if necessary!
-*     To add a second video, simply drag another copy of video sidebar widget to your sidebar and go through steps 1 to 10 again.
+* Simply drag the widget to the sidebar. The widget will drop automatically.
+* Key in the Title (if necessary).
+* Select Video Source from drop down list.
+* Key in Video ID (please look for instructions to find Video ID within this site).
+* Key in Width of video.
+* Key in Height of Video.
+* Select Auto Play settings. Select Yes to play flash video automatically after web page loads, or Select No to prevent Video from automatically playing after web page loads.
+* Auto play feature is not supported for certain video networks.
+* Lastly, remember to click on save.
+* A preview video of fixed width and height and without autoplay function will appear on top of the widget form.
+* If the video is correct, you may proceed to see the video live on your blog sidebar.
+* Re-enter width or height if necessary!
+* To add a second video, simply drag another copy of video sidebar widget to your sidebar and go through steps 1 to 10 again.
 
 ### How to use Random Video Widget
 
-*     Simply drag the widget to the sidebar. The widget will drop automatically.
-*     Key in the Title (if necessary).
-*     Key in Width.
-*     Key in Height.
-*     Select Video Source from drop down list.
-*     Key in Video ID (please look for instructions to find Video ID within this site).
-*     Repeat step 5 and 6 for all five video settings.
-*     Select Auto Play settings. Select Yes to play flash video automatically after web page loads, or Select No to prevent Video from automatically playing after web page loads.
-*     Auto play feature is not supported for certain video networks.
-*     Lastly, remember to click on save.
-*     A preview video of fixed width and height and without autoplay function will appear on top of the widget form.
-*     If the video is correct, you may proceed to see the video live on your blog sidebar.
-*     Re-enter width or height if necessary!
-*     Video ID or Source left empty will be automatically assigned with Video 1 Source and ID. For example, if you set in only 3 videos and left Video 4 and 5 empty. Video 4 and 5 will be assigned with Video 1 settings.
-*     To add a second Random video, simply drag another copy of Random Video Sidebar Widget to your sidebar and go through steps 1 to 11 again.
+*  Simply drag the widget to the sidebar. The widget will drop automatically.
+*  Key in the Title (if necessary).
+*  Key in Width.
+*  Key in Height.
+*  Select Video Source from drop down list.
+*  Key in Video ID (please look for instructions to find Video ID within this site).
+*  Repeat step 5 and 6 for all five video settings.
+*  Select Auto Play settings. Select Yes to play flash video automatically after web page loads, or Select No to prevent Video from automatically playing after web page loads.
+*  Auto play feature is not supported for certain video networks.
+*  Lastly, remember to click on save.
+*  A preview video of fixed width and height and without autoplay function will appear on top of the widget form.
+*  If the video is correct, you may proceed to see the video live on your blog sidebar.
+*  Re-enter width or height if necessary!
+*  Video ID or Source left empty will be automatically assigned with Video 1 Source and ID. For example, if you set in only 3 videos and left Video 4 and 5 empty. Video 4 and 5 will be assigned with Video 1 settings.
+*  To add a second Random video, simply drag another copy of Random Video Sidebar Widget to your sidebar and go through steps 1 to 11 again.
 
 ### Important Note for Random Video Sidebar Widget
 
@@ -75,23 +75,23 @@ Reload the webpage where you use the widget, each time you reload, the widget wi
 
 ### How to use Post Meta Video Widget
 
-*     Please drag Post Meta Widget to Sidebar, The widget will drop open automatically. Please read and follow the instructions. There is no setting within the widget.
-*     Go to individual post or page edit to setup the Widget setting, Find Post Meta Video Widget Settings within post or page editor. You can find the setup instructions there.
+*  Please drag Post Meta Widget to Sidebar, The widget will drop open automatically. Please read and follow the instructions. There is no setting within the widget.
+*  Go to individual post or page edit to setup the Widget setting, Find Post Meta Video Widget Settings within post or page editor. You can find the setup instructions there.
 
 ### Embed Video in Post / Page Content
 
-*     Go to Add New under Posts or Pages.
-*     Wait for TinyMCE Editor to load.
-*     Look for the yellow color video quicktag on the first row of quicktags on the TinyMCE editor.
+*  Go to Add New under Posts or Pages.
+*  Wait for TinyMCE Editor to load.
+*  Look for the yellow color video quicktag on the first row of quicktags on the TinyMCE editor.
 ![Video Quicktag] (http://i.imgur.com/0e2C1GP.png)
-*     Click on it will bring up a dialog box.
+*  Click on it will bring up a dialog box.
 ![Popup Dialog] (http://i.imgur.com/iW5pC5O.png)
-*     Fill in the Video ID and Select the Video Source accordingly. Fill up all other option or leave it to use default setting.
-*     Click insert and a video shortcode will appear on the textarea of the editor.
+*  Fill in the Video ID and Select the Video Source accordingly. Fill up all other option or leave it to use default setting.
+*  Click insert and a video shortcode will appear on the textarea of the editor.
 ![Shortcode in Editor] (http://i.imgur.com/BQJ8Ycc.png)
-*     Save draft and click on preview to view video.
-*     To align video. Simply highlight the shortcode and click on alignment quicktag on the editor.
-*     Publish post or page after filling up content.
+*  Save draft and click on preview to view video.
+*  To align video. Simply highlight the shortcode and click on alignment quicktag on the editor.
+*  Publish post or page after filling up content.
 
 ### Youtube Video ID
 
