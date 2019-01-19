@@ -78,7 +78,8 @@ Reload the webpage where you use the widget, each time you reload, the widget wi
 *  Please drag Post Meta Widget to Sidebar, The widget will drop open automatically. Please read and follow the instructions. There is no setting within the widget.
 *  Go to individual post or page edit to setup the Widget setting, Find Post Meta Video Widget Settings within post or page editor. You can find the setup instructions there.
 
-### Embed Video in Post / Page Content
+### Embed Video in Post / Page Content 
+( **Note: For WordPress version less than 5.0 only!** TinyMCE editor button will only appear in WordPress version less than 5.0, however for backward compatibility, the shortcode will continue to work. )
 
 *  Go to Add New under Posts or Pages.
 *  Wait for TinyMCE Editor to load.
