@@ -29,7 +29,7 @@
 ### Deploy Widgets and Admin Settings Page
 
 * After activating plugin, go to Appearance > Widgets to set them up in your sidebar!
-* There is a plugin admin page under settings. You can **check to disable** any widgets. By default all widgets will be loaded.
+* There is a plugin admin page under settings. By default all widgets will be loaded, you do not need to check anything unless you are not using it. You can **check to disable** any widgets.  
 
 ### How to use Video Sidebar Widgets
 
